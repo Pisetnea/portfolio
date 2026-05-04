@@ -1,194 +1,596 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Piset Nea — Junior Web Developer based in Phnom Penh, Cambodia. Crafting clean, performant web experiences.">
 
-        <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet">
 
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+    <title>Piset Nea — Web Developer</title>
+</head>
+<body class="dark-theme">
 
-        <title>Portfolio website complete</title>
-    </head>
-    <body>
-        <header class="l-header">
-            <nav class="nav bd-grid">
-                <div>
-                    <a href="#" class="nav__logo">Piset</a>
-                </div>
+    <!-- ===== HEADER ===== -->
+    <header class="l-header" id="header">
+        <nav class="nav bd-grid">
+            <a href="#home" class="nav__logo">Piset<span class="nav__logo-dot">.dev</span></a>
 
-                <div class="nav__menu" id="nav-menu">
-                    <ul class="nav__list">
-                        <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
-                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                        <li class="nav__item"><a href="#Experience" class="nav__link">Experience</a></li>
-                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
-                    </ul>
-                </div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home"       class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="#about"      class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#skills"     class="nav__link">Skills</a></li>
+                    <li class="nav__item"><a href="#projects"   class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
+                    <li class="nav__item"><a href="#contact"    class="nav__link">Contact</a></li>
+                </ul>
+            </div>
 
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class='bx bx-moon' id="theme-icon"></i>
+                </button>
                 <div class="nav__toggle" id="nav-toggle">
                     <i class='bx bx-menu'></i>
                 </div>
-            </nav>
-        </header>
+            </div>
+        </nav>
+    </header>
 
-        <main class="l-main">
-            <section class="home bd-grid" id="home">
-                <div class="home__data">
-                    <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">Piset</span><br> Web Development</h1>
+    <main class="l-main">
 
-                    <a href="#contact" class="button">Contact</a>
+        <!-- ===== HOME ===== -->
+        <section class="home bd-grid" id="home">
+            <div class="home__data">
+                <div class="home__badge">
+                    <span class="home__badge-dot"></span>
+                    Available for job opportunities
+                </div>
+
+                <h1 class="home__title">
+                    Hello, I'm
+                    <span class="home__title-color">Piset Nea</span>
+                    <span class="home__title-role">// Web Developer</span>
+                </h1>
+
+                <p class="home__description">
+                    I craft clean, performant web experiences with a passion for thoughtful UI and robust backend systems. Based in Phnom Penh, Cambodia.
+                </p>
+
+                <div class="home__buttons">
+                    <a href="#projects" class="button button--primary">View Projects <i class='bx bx-right-arrow-alt'></i></a>
+                    <a href="#contact"  class="button button--outline">Get in Touch</a>
                 </div>
 
                 <div class="home__social">
-                    <a href="" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
-                    <a href="" class="home__social-icon"><i class='bx bxl-behance' ></i></a>
-                    <a href="" class="home__social-icon"><i class='bx bxl-github' ></i></a>
+                    <a href="https://www.linkedin.com/in/piset-nea-187266394/" class="home__social-icon" target="_blank" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://www.facebook.com/singel.sing.75"          class="home__social-icon" target="_blank" title="Facebook"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://t.me/Piset_Nea"                           class="home__social-icon" target="_blank" title="Telegram"><i class='bx bxl-telegram'></i></a>
+                    <a href="https://github.com/Pisetnea"                      class="home__social-icon" target="_blank" title="GitHub"><i class='bx bxl-github'></i></a>
                 </div>
-
-                <div class="home__img">
-                    <svg class="home__blob" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                        <mask id="mask0" mask-type="alpha">
-                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                        </mask>
-                        <g mask="url(#mask0)">
-                            <path d="M9.19024 145.964C34.0253 76.5814 114.865 54.7299 184.111 29.4823C245.804 6.98884 311.86 -14.9503 370.735 14.143C431.207 44.026 467.948 107.508 477.191 174.311C485.897 237.229 454.931 294.377 416.506 344.954C373.74 401.245 326.068 462.801 255.442 466.189C179.416 469.835 111.552 422.137 65.1576 361.805C17.4835 299.81 -17.1617 219.583 9.19024 145.964Z"/>
-                            <image class="home__blob-img" x="50" y="60" href="assets/img/profile.png"/>
-                        </g>
-                    </svg>
-                </div>
-            </section>
-
-            <section class="about section " id="about">
-                <h2 class="section-title">About</h2>
-
-                <div class="about__container bd-grid">
-                    <div class="about__img">
-                        <img src="assets/img/photo_2025-08-02_18-01-27.jpg" alt="">
-                    </div>
-                    
-                    <div>
-                        <h2 class="about__subtitle">I'am Piset</h2>
-                        <p class="about__text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate cum expedita quo culpa tempora, assumenda, quis fugiat ut voluptates soluta, aut earum nemo recusandae cumque perferendis! Recusandae alias accusamus atque.</p>           
-                    </div>                                   
-                </div>
-            </section>
-
-            <section class="skills section" id="skills">
-                <h2 class="section-title">Skills</h2>
-
-                <div class="skills__container bd-grid">          
-                    <div>
-                        <h2 class="skills__subtitle">Profesional Skills</h2>
-                        <p class="skills__text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Velit optio id vero amet, alias architecto consectetur error eum eaque sit.</p>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-html5 skills__icon'></i>
-                                <span class="skills__name">HTML5</span>
-                            </div>
-                            <div class="skills__bar skills__html">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">95%</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-css3 skills__icon'></i>
-                                <span class="skills__name">CSS3</span>
-                            </div>
-                            <div class="skills__bar skills__css">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">85%</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-javascript skills__icon' ></i>
-                                <span class="skills__name">JAVASCRIPT</span>
-                            </div>
-                            <div class="skills__bar skills__js">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">65%</span>
-                            </div>
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxs-paint skills__icon'></i>
-                                <span class="skills__name">UX/UI</span>
-                            </div>
-                            <div class="skills__bar skills__ux">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">85%</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div>              
-                        <img src="assets/img/work3.jpg" alt="" class="skills__img">
-                    </div>
-                </div>
-            </section>
-
-            <section class="work section" id="Experience">
-                <h2 class="section-title">Experience</h2>
-
-                <div class="work__container bd-grid">
-                    <a href="" class="work__img">
-                        <img src="assets/img/work1.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work2.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work3.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work4.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work5.jpg" alt="">
-                    </a>
-                    <a href="" class="work__img">
-                        <img src="assets/img/work6.jpg" alt="">
-                    </a>
-                </div>
-            </section>
-
-            <section class="contact section" id="contact">
-                <h2 class="section-title">Contact</h2>
-
-                <div class="contact__container bd-grid">
-                    <form action="" class="contact__form">
-                        <input type="text" placeholder="Name" class="contact__input">
-                        <input type="mail" placeholder="Email" class="contact__input">
-                        <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
-                        <input type="button" value="Sumit" class="contact__button button">
-                    </form>
-                </div>
-            </section>
-        </main>
-
-        <footer class="footer">
-            <p class="footer__title">Piset Nea</p>
-            <div class="footer__social">
-                <a href="#" class="footer__icon"><i class='bx bxl-facebook' ></i></a>
-                <a href="#" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
-                <a href="#" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
             </div>
-            <p class="footer__copy">&#169; @piset. All rigths reserved</p>
-        </footer>
 
-        <script src="https://unpkg.com/scrollreveal"></script>
+            <div class="home__visual">
+                <div class="home__profile-wrap" id="profileWrap">
+                    <!-- Blob SVG shape -->
+                    <svg class="home__blob" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <clipPath id="blobClip">
+                                <path class="home__blob-path" d="M320,200 C320,264 264,320 200,320 C136,320 80,264 80,200 C80,136 136,80 200,80 C264,80 320,136 320,200 Z"/>
+                            </clipPath>
+                        </defs>
+                        <path class="home__blob-fill" d="M320,200 C320,264 264,320 200,320 C136,320 80,264 80,200 C80,136 136,80 200,80 C264,80 320,136 320,200 Z"/>
+                        <!-- Profile initial / replace with image -->
+                        <text x="200" y="215" class="home__blob-initials" text-anchor="middle">PN</text>
+                        Uncomment and update src to use real photo:
+                        <image clip-path="url(#blobClip)" x="80" y="80" width="240" height="240" href="assets/img/profile.png" preserveAspectRatio="xMidYMid slice"/>
+                       
+                    </svg>
 
-        <script src="assets/js/main.js"></script>
-    </body>
+                    <!-- Floating tech chips shown on hover -->
+                    <div class="home__tech-tags" aria-hidden="true">
+                        <span class="tech-tag tech-tag--1" title="HTML5">HTML5</span>
+                        <span class="tech-tag tech-tag--2" title="Vue.js">Vue.js</span>
+                        <span class="tech-tag tech-tag--3" title="Laravel">Laravel</span>
+                        <span class="tech-tag tech-tag--4" title="Python">Python</span>
+                        <span class="tech-tag tech-tag--5" title="PHP">PHP</span>
+                        <span class="tech-tag tech-tag--6" title="OOP TypeScript">OOP TypeScript</span>
+                        <span class="tech-tag tech-tag--7" title="CSS3">CSS3</span>
+                        <span class="tech-tag tech-tag--8" title="Node.js">Node.js</span>
+                        <span class="tech-tag tech-tag--9" title="JavaScript">JavaScript</span>
+                        <span class="tech-tag tech-tag--10" title="MySQL">MySQL</span>
+                        <span class="tech-tag tech-tag--11" title="Git">Git</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section class="about section" id="about">
+            <div class="section__header">
+                <span class="section__label">About me</span>
+                <h2 class="section-title">Who I Am</h2>
+            </div>
+
+            <div class="about__container bd-grid">
+                <div class="about__img-wrap reveal">
+                    <div class="about__img-box">
+                        Replace with: <img src="assets/img/profile1.png" alt="Piset Nea">
+                        <div class="about__img-placeholder"><i class='bx bx-code-alt'></i></div>
+                    </div>
+                    <div class="about__img-tag">Junior Developer</div>
+                </div>
+
+                <div class="about__content reveal">
+                    <h3 class="about__subtitle">I'm Piset Nea</h3>
+                    <p class="about__text">
+                        I'm a passionate web developer based in Phnom Penh, Cambodia, dedicated to building digital experiences that are both beautiful and functional. I believe great software starts with empathy for the end user.
+                    </p>
+                    <p class="about__text">
+                        My journey began with HTML &amp; CSS, and I've grown into a developer comfortable working across the full web stack — from pixel-perfect frontends to robust backend APIs with Laravel and Python.
+                    </p>
+                    <p class="about__text">
+                        Always learning, always building. Currently deepening my skills in Vue.js and modern DevOps practices.
+                    </p>
+
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <span class="about__stat-num">2+</span>
+                            <span class="about__stat-label">Years learning</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-num">10+</span>
+                            <span class="about__stat-label">Projects built</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-num">6+</span>
+                            <span class="about__stat-label">Tech stacks</span>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="button button--primary">Let's Work Together</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS ===== -->
+        <section class="skills section" id="skills">
+            <div class="section__header">
+                <span class="section__label">What I know</span>
+                <h2 class="section-title">Skills &amp; Technologies</h2>
+            </div>
+
+            <div class="skills__container bd-grid">
+
+                <!-- Frontend -->
+                <div class="skills__category reveal">
+                    <div class="skills__category-header">
+                        <span class="skills__category-dot skills__category-dot--front"></span>
+                        <h3 class="skills__category-title">Frontend</h3>
+                    </div>
+                    <div class="skills__list">
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxl-html5 skills__icon'></i><span class="skills__name">HTML5</span></div>
+                            <div class="skills__bar"><div class="skills__fill" data-width="95"></div></div>
+                            <span class="skills__percentage">95%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxl-css3 skills__icon'></i><span class="skills__name">CSS3</span></div>
+                            <div class="skills__bar"><div class="skills__fill" data-width="85"></div></div>
+                            <span class="skills__percentage">85%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxl-javascript skills__icon'></i><span class="skills__name">JavaScript</span></div>
+                            <div class="skills__bar"><div class="skills__fill" data-width="65"></div></div>
+                            <span class="skills__percentage">65%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxl-vuejs skills__icon'></i><span class="skills__name">Vue.js</span></div>
+                            <div class="skills__bar"><div class="skills__fill" data-width="55"></div></div>
+                            <span class="skills__percentage">55%</span>
+                        </div>
+                    </div>
+                    <div class="skills__chips">
+                        <!-- <span class="skills__chip">Tailwind</span> -->
+                        <span class="skills__chip">SCSS</span>
+                        <span class="skills__chip">Figma</span>
+                        <span class="skills__chip">UX/UI</span>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skills__category reveal">
+                    <div class="skills__category-header">
+                        <span class="skills__category-dot skills__category-dot--back"></span>
+                        <h3 class="skills__category-title">Backend</h3>
+                    </div>
+                    <div class="skills__list">
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxl-php skills__icon skills__icon--back'></i><span class="skills__name">Laravel</span></div>
+                            <div class="skills__bar"><div class="skills__fill skills__fill--back" data-width="70"></div></div>
+                            <span class="skills__percentage">70%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxl-python skills__icon skills__icon--back'></i><span class="skills__name">Python</span></div>
+                            <div class="skills__bar"><div class="skills__fill skills__fill--back" data-width="60"></div></div>
+                            <span class="skills__percentage">60%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bx-data skills__icon skills__icon--back'></i><span class="skills__name">MySQL</span></div>
+                            <div class="skills__bar"><div class="skills__fill skills__fill--back" data-width="75"></div></div>
+                            <span class="skills__percentage">75%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bx-server skills__icon skills__icon--back'></i><span class="skills__name">REST API</span></div>
+                            <div class="skills__bar"><div class="skills__fill skills__fill--back" data-width="68"></div></div>
+                            <span class="skills__percentage">68%</span>
+                        </div>
+                    </div>
+                    <div class="skills__chips">
+                        <span class="skills__chip">Node.js</span>
+                        <!-- <span class="skills__chip">PostgreSQL</span> -->
+                        <span class="skills__chip">PHP</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skills__category reveal">
+                    <div class="skills__category-header">
+                        <span class="skills__category-dot skills__category-dot--tools"></span>
+                        <h3 class="skills__category-title">Tools</h3>
+                    </div>
+                    <div class="skills__list">
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxl-git skills__icon skills__icon--tools'></i><span class="skills__name">Git / GitHub</span></div>
+                            <div class="skills__bar"><div class="skills__fill skills__fill--tools" data-width="80"></div></div>
+                            <span class="skills__percentage">80%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bx-code-curly skills__icon skills__icon--tools'></i><span class="skills__name">VS Code</span></div>
+                            <div class="skills__bar"><div class="skills__fill skills__fill--tools" data-width="90"></div></div>
+                            <span class="skills__percentage">90%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxs-paint skills__icon skills__icon--tools'></i><span class="skills__name">Figma / UX</span></div>
+                            <div class="skills__bar"><div class="skills__fill skills__fill--tools" data-width="75"></div></div>
+                            <span class="skills__percentage">75%</span>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bx-terminal skills__icon skills__icon--tools'></i><span class="skills__name">Linux / CLI</span></div>
+                            <div class="skills__bar"><div class="skills__fill skills__fill--tools" data-width="60"></div></div>
+                            <span class="skills__percentage">60%</span>
+                        </div>
+                    </div>
+                    <div class="skills__chips">
+                        <span class="skills__chip">Docker</span>
+                        <span class="skills__chip">Postman</span>
+                        <span class="skills__chip">npm</span>
+                        <span class="skills__chip">Composer</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS ===== -->
+        <section class="projects section" id="projects">
+            <div class="section__header">
+                <span class="section__label">What I've built</span>
+                <h2 class="section-title">Projects</h2>
+            </div>
+
+            <div class="projects__container bd-grid">
+
+                <!-- Card 1 -->
+                <div class="project__card reveal">
+                    <div class="project__front">
+                        <div class="project__preview project__preview--1">
+                            <i class='bx bx-store-alt project__emoji'></i>
+                            <span class="project__type-badge">Full Stack</span>
+                        </div>
+                        <div class="project__front-meta">
+                            <h3 class="project__front-title">Mlupdong Restaurant Management</h3>
+                            <p class="project__front-hint">Hover to see details</p>
+                        </div>
+                    </div>
+                    <div class="project__back">
+                        <h3 class="project__back-title">Mlupdong Restaurant Management System</h3>
+                        <p class="project__back-desc">Provide user order real-time to KDS jsut scan QR from the table, user authentication, and payment integration. Built with Laravel & redis websocket; Vue.js.</p>
+                        <div class="project__tags">
+                            <span class="project__tag">Laravel</span>
+                            <span class="project__tag">Vue.js</span>
+                            <span class="project__tag">MySQL</span>
+                            <span class="project__tag">JWT token</span>
+                            <span class="project__tag">Vuetify</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="https://github.com/phea-ly/MlupDong-RestaurantsManagementSystem" class="project__link project__link--gh" target="_blank"><i class='bx bxl-github'></i> GitHub</a>
+                            <a href="#"                            class="project__link project__link--live" target="_blank"><i class='bx bx-link-external'></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="project__card reveal">
+                    <div class="project__front">
+                        <div class="project__preview project__preview--2">
+                            <i class='bx bx-task project__emoji'></i>
+                            <span class="project__type-badge">Frontend</span>
+                        </div>
+                        <div class="project__front-meta">
+                            <h3 class="project__front-title">Task Management App</h3>
+                            <p class="project__front-hint">Hover to see details</p>
+                        </div>
+                    </div>
+                    <div class="project__back">
+                        <h3 class="project__back-title">Task Management App</h3>
+                        <p class="project__back-desc">A Kanban-style task manager with drag-and-drop columns, priority labels, due dates, and local persistence. Clean, responsive and fast.</p>
+                        <div class="project__tags">
+                            <span class="project__tag">JavaScript</span>
+                            <span class="project__tag">CSS3</span>
+                            <span class="project__tag">HTML5</span>
+                            <span class="project__tag">LocalStorage</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="https://github.com/Pisetnea" class="project__link project__link--gh"   target="_blank"><i class='bx bxl-github'></i> GitHub</a>
+                            <a href="#"                            class="project__link project__link--live" target="_blank"><i class='bx bx-link-external'></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="project__card reveal">
+                    <div class="project__front">
+                        <div class="project__preview project__preview--3">
+                            <i class='bx bx-globe project__emoji'></i>
+                            <span class="project__type-badge">Portfolio</span>
+                        </div>
+                        <div class="project__front-meta">
+                            <h3 class="project__front-title">Personal Portfolio</h3>
+                            <p class="project__front-hint">Hover to see details</p>
+                        </div>
+                    </div>
+                    <div class="project__back">
+                        <h3 class="project__back-title">Personal Portfolio</h3>
+                        <p class="project__back-desc">A fully responsive developer portfolio with smooth scroll animations, dark/light mode toggle, tech hover effects, and optimized performance. Built from scratch.</p>
+                        <div class="project__tags">
+                            <span class="project__tag">HTML5</span>
+                            <span class="project__tag">CSS3</span>
+                            <span class="project__tag">JavaScript</span>
+                            <span class="project__tag">ScrollReveal</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="https://github.com/Pisetnea" class="project__link project__link--gh"   target="_blank"><i class='bx bxl-github'></i> GitHub</a>
+                            <a href="#"                            class="project__link project__link--live" target="_blank"><i class='bx bx-link-external'></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="project__card reveal">
+                    <div class="project__front">
+                        <div class="project__preview project__preview--4">
+                            <i class='bx bx-bar-chart-alt-2 project__emoji'></i>
+                            <span class="project__type-badge">Full Stack</span>
+                        </div>
+                        <div class="project__front-meta">
+                            <h3 class="project__front-title">Data Dashboard</h3>
+                            <p class="project__front-hint">Hover to see details</p>
+                        </div>
+                    </div>
+                    <div class="project__back">
+                        <h3 class="project__back-title">Data Dashboard</h3>
+                        <p class="project__back-desc">A Python-powered analytics dashboard with interactive Chart.js visualizations, CSV data import, date range filters, and PDF report export.</p>
+                        <div class="project__tags">
+                            <span class="project__tag">Python</span>
+                            <span class="project__tag">Flask</span>
+                            <span class="project__tag">Chart.js</span>
+                            <span class="project__tag">Bootstrap</span>
+                            <span class="project__tag">Pandas</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="https://github.com/Pisetnea" class="project__link project__link--gh"   target="_blank"><i class='bx bxl-github'></i> GitHub</a>
+                            <a href="#"                            class="project__link project__link--live" target="_blank"><i class='bx bx-link-external'></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="project__card reveal">
+                    <div class="project__front">
+                        <div class="project__preview project__preview--5">
+                            <i class='bx bx-message-square-dots project__emoji'></i>
+                            <span class="project__type-badge">Backend</span>
+                        </div>
+                        <div class="project__front-meta">
+                            <h3 class="project__front-title">Chat Application</h3>
+                            <p class="project__front-hint">Hover to see details</p>
+                        </div>
+                    </div>
+                    <div class="project__back">
+                        <h3 class="project__back-title">Chat Application</h3>
+                        <p class="project__back-desc">A real-time chat app with rooms, user authentication, message history, and online presence indicators using WebSockets.</p>
+                        <div class="project__tags">
+                            <span class="project__tag">Node.js</span>
+                            <span class="project__tag">Socket.io</span>
+                            <span class="project__tag">MongoDB</span>
+                            <span class="project__tag">Vue.js</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="https://github.com/Pisetnea" class="project__link project__link--gh"   target="_blank"><i class='bx bxl-github'></i> GitHub</a>
+                            <a href="#"                            class="project__link project__link--live" target="_blank"><i class='bx bx-link-external'></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="project__card reveal">
+                    <div class="project__front">
+                        <div class="project__preview project__preview--6">
+                            <i class='bx bx-map project__emoji'></i>
+                            <span class="project__type-badge">Mobile Web</span>
+                        </div>
+                        <div class="project__front-meta">
+                            <h3 class="project__front-title">Local Guide App</h3>
+                            <p class="project__front-hint">Hover to see details</p>
+                        </div>
+                    </div>
+                    <div class="project__back">
+                        <h3 class="project__back-title">Local Guide App</h3>
+                        <p class="project__back-desc">A mobile-first web app for discovering local restaurants, landmarks, and events in Phnom Penh. Integrated with Google Maps API and user reviews.</p>
+                        <div class="project__tags">
+                            <span class="project__tag">JavaScript</span>
+                            <span class="project__tag">Google Maps</span>
+                            <span class="project__tag">Laravel</span>
+                            <span class="project__tag">MySQL</span>
+                        </div>
+                        <div class="project__links">
+                            <a href="https://github.com/Pisetnea" class="project__link project__link--gh"   target="_blank"><i class='bx bxl-github'></i> GitHub</a>
+                            <a href="#"                            class="project__link project__link--live" target="_blank"><i class='bx bx-link-external'></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== EXPERIENCE ===== -->
+        <section class="experience section" id="experience">
+            <div class="section__header">
+                <span class="section__label">Background</span>
+                <h2 class="section-title">Education &amp; Experience</h2>
+            </div>
+
+            <div class="experience__container bd-grid">
+                <div class="timeline">
+
+                    <div class="timeline__item reveal">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2023 — Present</span>
+                            <h3 class="timeline__title">Bachelor's in Information Technology</h3>
+                            <span class="timeline__org">University of Cambodia, Phnom Penh</span>
+                            <p class="timeline__desc">Studying CS fundamentals, web technologies, database design, and software engineering. Maintaining strong academic performance while building personal projects.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__item reveal">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2024 — Present</span>
+                            <h3 class="timeline__title">Freelance Web Developer</h3>
+                            <span class="timeline__org">Independent — Remote</span>
+                            <p class="timeline__desc">Designing and developing websites for local businesses. Delivering responsive, mobile-first designs with clean code and thorough documentation for each client.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__item reveal">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2024</span>
+                            <h3 class="timeline__title">Full-Stack Web Dev Bootcamp</h3>
+                            <span class="timeline__org">Self-directed Online Training</span>
+                            <p class="timeline__desc">Intensive project-based training in HTML, CSS, JavaScript, Laravel, Vue.js, and MySQL. Completed 8 capstone projects across the full stack.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline__item reveal">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2022</span>
+                            <h3 class="timeline__title">Started Coding Journey</h3>
+                            <span class="timeline__org">freeCodeCamp &amp; The Odin Project</span>
+                            <p class="timeline__desc">Began with programming fundamentals, HTML/CSS, and JavaScript basics. Built first static websites and discovered a passion for web development.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="contact section" id="contact">
+            <div class="section__header">
+                <span class="section__label">Let's talk</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+
+            <div class="contact__container bd-grid">
+
+                <div class="contact__info reveal">
+                    <h3 class="contact__info-title">Open to new opportunities</h3>
+                    <p class="contact__info-text">Have a project in mind, a job opportunity, or just want to say hello? My inbox is always open — I'll get back to you quickly.</p>
+
+                    <ul class="contact__list">
+                        <li class="contact__item">
+                            <span class="contact__icon-wrap"><i class='bx bx-envelope'></i></span>
+                            <a href="mailto:piset.nea@student.passerellesnumeriques.org" class="contact__detail">piset.nea@student.passerellesnumeriques.org</a>
+                        </li>
+                        <li class="contact__item">
+                            <span class="contact__icon-wrap"><i class='bx bxl-telegram'></i></span>
+                            <a href="https://t.me/Piset_Nea" class="contact__detail" target="_blank">t.me/Piset_Nea</a>
+                        </li>
+                        <li class="contact__item">
+                            <span class="contact__icon-wrap"><i class='bx bxl-github'></i></span>
+                            <a href="https://github.com/Pisetnea" class="contact__detail" target="_blank">github.com/Pisetnea</a>
+                        </li>
+                        <li class="contact__item">
+                            <span class="contact__icon-wrap"><i class='bx bxl-linkedin'></i></span>
+                            <a href="https://www.linkedin.com/in/piset-nea-187266394/" class="contact__detail" target="_blank">LinkedIn Profile</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <form action="" class="contact__form reveal" id="contact-form">
+                    <div class="contact__form-row">
+                        <div class="contact__form-group">
+                            <label class="contact__label" for="name">Name</label>
+                            <input type="text" id="name" class="contact__input" placeholder="Your name" required>
+                        </div>
+                        <div class="contact__form-group">
+                            <label class="contact__label" for="email">Email</label>
+                            <input type="email" id="email" class="contact__input" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+                    <div class="contact__form-group">
+                        <label class="contact__label" for="subject">Subject</label>
+                        <input type="text" id="subject" class="contact__input" placeholder="What's this about?">
+                    </div>
+                    <div class="contact__form-group">
+                        <label class="contact__label" for="message">Message</label>
+                        <textarea id="message" class="contact__input contact__textarea" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+                    </div>
+                    <input type="button" value="Send Message →" class="button button--primary contact__button" id="submit-btn">
+                    <div class="contact__success" id="contact-success">
+                        <i class='bx bx-check-circle'></i> Message sent! I'll get back to you soon.
+                    </div>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer__inner bd-grid">
+            <p class="footer__title">Piset Nea</p>
+            <p class="footer__sub">Web Developer · Phnom Penh, Cambodia</p>
+            <div class="footer__social">
+                <a href="https://www.facebook.com/singel.sing.75"          class="footer__icon" target="_blank"><i class='bx bxl-facebook'></i></a>
+                <a href="https://t.me/Piset_Nea"                           class="footer__icon" target="_blank"><i class='bx bxl-telegram'></i></a>
+                <a href="https://www.linkedin.com/in/piset-nea-187266394/" class="footer__icon" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/Pisetnea"                      class="footer__icon" target="_blank"><i class='bx bxl-github'></i></a>
+            </div>
+            <p class="footer__copy">&#169; 2025 Piset Nea. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ScrollReveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="assets/js/main.js"></script>
+</body>
 </html>
