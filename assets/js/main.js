@@ -131,45 +131,22 @@ function setupSkillBars() {
 setupSkillBars();
 
 /* ===== CONTACT FORM ===== */
-const submitBtn    = document.getElementById('submit-btn');
 const contactForm  = document.getElementById('contact-form');
+const submitBtn    = document.getElementById('submit-btn');
 const successMsg   = document.getElementById('contact-success');
 
-if (submitBtn) {
-    submitBtn.addEventListener('click', () => {
-        // Basic validation
-        const name    = document.getElementById('name')?.value.trim();
-        const email   = document.getElementById('email')?.value.trim();
-        const message = document.getElementById('message')?.value.trim();
-
-        if (!name || !email || !message) {
-            // Shake effect on empty required fields
-            [name, email, message].forEach((val, i) => {
-                const inputs = contactForm.querySelectorAll('.contact__input');
-                if (!val && inputs[i]) {
-                    inputs[i].style.borderColor = 'var(--second-color)';
-                    setTimeout(() => {
-                        inputs[i].style.borderColor = '';
-                    }, 2000);
-                }
-            });
+if (contactForm) {
+    contactForm.addEventListener('submit', () => {
+        if (!contactForm.checkValidity()) {
             return;
         }
 
-        // Show success
-        submitBtn.value = 'Sending...';
-        submitBtn.style.opacity = '0.7';
+        if (submitBtn) {
+            submitBtn.innerHTML = "Sending <i class='bx bx-envelope'></i>";
+            submitBtn.style.opacity = '0.7';
+        }
 
-        setTimeout(() => {
-            contactForm.querySelectorAll('.contact__input').forEach(input => {
-                input.value = '';
-            });
-            submitBtn.value   = 'Send Message →';
-            submitBtn.style.opacity = '1';
-
-            successMsg.classList.add('show');
-            setTimeout(() => successMsg.classList.remove('show'), 5000);
-        }, 800);
+        successMsg?.classList.add('show');
     });
 }
 
